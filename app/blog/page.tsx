@@ -15,7 +15,7 @@ export default function BlogPage() {
   return (
     <main className="max-w-2xl mx-auto px-6 py-16">
       <h1 className="text-2xl font-semibold tracking-tight mb-12">
-        Zero to One Engineering
+        Zero to One Engineering by Sayandip
       </h1>
 
       {groups.length === 0 ? (
